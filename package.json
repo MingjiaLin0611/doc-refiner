@@ -1,0 +1,13 @@
+{
+  "name": "langgraph-frontend-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A TypeScript LangGraph demo for requirement scheduling analysis and engineering spec generation.",
+  "scripts": {
+    "start": "node src/cli.ts",
+    "start:stream": "node src/cli.ts --stream",
+    "start:debug": "node src/cli.ts --stream --debug-breakpoints",
+    "smoke": "powershell -Command \"$env:DEMO_PROVIDER='stub'; $env:AUTO_HUMAN_REVIEW_ACTION='approve'; node src/cli.ts --stream\""
+  }
+}
